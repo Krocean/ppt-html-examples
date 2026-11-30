@@ -4,6 +4,8 @@
 
 > 이 덱들을 만든 도구는 **[PPHTML-BD](https://github.com/Krocean/PPHTML-BD)** 입니다. HTML 을 PowerPoint 슬라이드 쇼 안에서 그대로 움직이게 합니다. 쓸모 있었다면 그 저장소에 ⭐ 를 눌러 주세요.
 
+**[▶ 브라우저로 바로 보기](https://krocean.github.io/ppt-html-examples/)**: 가상 회사로 만든 예시 덱 5개를 설치 없이 열어 볼 수 있습니다.
+
 ## 내려받기
 
 [ppt-html-examples-v1.zip](https://github.com/Krocean/ppt-html-examples/releases/download/v1/ppt-html-examples-v1.zip) (228MB)
