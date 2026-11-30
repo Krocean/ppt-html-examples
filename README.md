@@ -2,6 +2,8 @@
 
 [ppt-html 스킬](https://github.com/Krocean/PPHTML-BD)로 만든 발표 자료 예시 모음입니다. 덱 18개가 zip 하나에 들어 있습니다.
 
+> 이 덱들을 만든 도구는 **[PPHTML-BD](https://github.com/Krocean/PPHTML-BD)** 입니다. HTML 을 PowerPoint 슬라이드 쇼 안에서 그대로 움직이게 합니다. 쓸모 있었다면 그 저장소에 ⭐ 를 눌러 주세요.
+
 ## 내려받기
 
 [ppt-html-examples-v1.zip](https://github.com/Krocean/ppt-html-examples/releases/download/v1/ppt-html-examples-v1.zip) (228MB)
