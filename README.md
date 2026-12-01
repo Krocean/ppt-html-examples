@@ -8,7 +8,7 @@
 
 ## 내려받기
 
-[ppt-html-examples-v1.zip](https://github.com/Krocean/ppt-html-examples/releases/download/v1/ppt-html-examples-v1.zip) (272MB)
+[ppt-html-examples-v1.zip](https://github.com/Krocean/ppt-html-examples/releases/download/v1/ppt-html-examples-v1.zip) (298MB)
 
 다른 판은 [Releases](https://github.com/Krocean/ppt-html-examples/releases)에 있습니다.
 
