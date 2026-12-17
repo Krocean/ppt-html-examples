@@ -1,6 +1,6 @@
 # ppt-html-examples
 
-[ppt-html 스킬](https://github.com/Krocean/PPHTML-BD)로 만든 발표 자료 예시 모음입니다. 덱 18개가 zip 하나에 들어 있습니다.
+[ppt-html 스킬](https://github.com/Krocean/PPHTML-BD)로 만든 발표 자료 예시 모음입니다. 덱 18개를 Windows용과 Mac용 zip으로 나눠 올려 두었습니다.
 
 > 이 덱들을 만든 도구는 **[PPHTML-BD](https://github.com/Krocean/PPHTML-BD)** 입니다. HTML 을 PowerPoint 슬라이드 쇼 안에서 그대로 움직이게 합니다. 쓸모 있었다면 그 저장소에 ⭐ 를 눌러 주세요.
 
@@ -8,7 +8,10 @@
 
 ## 내려받기
 
-[ppt-html-examples-v1.zip](https://github.com/Krocean/ppt-html-examples/releases/download/v1/ppt-html-examples-v1.zip) (298MB)
+- **Windows**: [ppt-html-examples-v1.zip](https://github.com/Krocean/ppt-html-examples/releases/download/v1/ppt-html-examples-v1.zip) (265MB)
+- **Mac**: [ppt-html-examples-v1-mac.zip](https://github.com/Krocean/ppt-html-examples/releases/download/v1/ppt-html-examples-v1-mac.zip) (299MB)
+
+> **2026년 12월 17일까지 받으셨다면 다시 받아 주세요.** 예전 파일에는 Mac용 콘텐츠가 함께 들어 있어서, 일부 Windows PowerPoint에서 "올바르게 설치되지 않아 이 기능을 시작할 수 없습니다" 오류가 나왔습니다. 새 파일은 Windows용과 Mac용을 나눠서 이 오류가 나오지 않습니다. 문서 보안(DRM) 프로그램이 있는 회사 PC에서 정지 그림으로만 남던 문제도 고쳤습니다.
 
 다른 판은 [Releases](https://github.com/Krocean/ppt-html-examples/releases)에 있습니다.
 
@@ -16,7 +19,7 @@
 
 폴더 하나가 덱 하나이고, 폴더마다 다음 파일이 있습니다.
 
-- `이름.pptm`: 발표용 PowerPoint 파일. 슬라이드 쇼를 시작하면 슬라이드가 그 자리에서 움직이는 웹 화면으로 바뀝니다. Windows(PowerPoint 데스크톱 앱, 매크로 허용)와 Mac(Microsoft 365용 PowerPoint for Mac) 모두에서 움직입니다.
+- `이름.pptm`(Windows용) 또는 `이름_Mac.pptm`(Mac용): 발표용 PowerPoint 파일. 슬라이드 쇼를 시작하면 슬라이드가 그 자리에서 움직이는 웹 화면으로 바뀝니다. Windows는 PowerPoint 데스크톱 앱에서 매크로를 허용해야 하고, Mac은 Microsoft 365용 PowerPoint for Mac에서 엽니다.
 - `이름.html`: 같은 내용을 웹 브라우저로 보는 파일. 더블클릭하면 바로 열리고 Mac·휴대폰에서도 됩니다. ←/→ 키로 넘깁니다.
 - `design.md`: 그 덱의 디자인 규칙(색, 글꼴, 간격, 움직임). 있는 덱만 들어 있습니다.
 
@@ -24,7 +27,7 @@
 
 ## Mac에서 여는 방법
 
-1. `.pptm`을 엽니다. 매크로를 끌지 묻는 창이 나오면 어느 쪽을 골라도 됩니다(Mac에서는 매크로를 쓰지 않습니다).
+1. Mac용 zip의 `_Mac.pptm`을 엽니다. 매크로를 끌지 묻는 창이 나오면 어느 쪽을 골라도 됩니다(Mac에서는 매크로를 쓰지 않습니다).
 2. 슬라이드 쇼를 시작합니다.
 3. 웹 화면 안을 누른 뒤 다음 장으로 갈 때는 Esc를 누르고 →를 누릅니다(쇼 왼쪽 아래 화살표도 됩니다). 페이지 안의 '다음 장' 단추와 목차는 Mac에서는 장을 넘기지 못하고 이 안내를 띄웁니다.
 
